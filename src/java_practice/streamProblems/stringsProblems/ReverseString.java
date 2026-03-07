@@ -16,7 +16,7 @@ public class ReverseString {
                             .collect(Collectors.joining());
                 }
         ));
-        System.out.println("Reversed String = "+reversString);
+        System.out.println("Reversed String = "+reversString);//output= srepoleveD avaJ olleH
 
     }
 }
